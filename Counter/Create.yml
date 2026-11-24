@@ -1,0 +1,29 @@
+info:
+  name: Create
+  type: http
+  seq: 65
+
+http:
+  method: POST
+  url: http://localhost:8080/counter/create
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Authorization
+      value: Bearer <YOUR_JWT_TOKEN>
+  body:
+    type: json
+    data: |-
+      {
+        "name": "STUDENT_ADMISSION1",
+        "initial": "ADM",
+        "latestValue": 0
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

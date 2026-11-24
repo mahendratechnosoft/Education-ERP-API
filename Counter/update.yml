@@ -1,0 +1,40 @@
+info:
+  name: update
+  type: http
+  seq: 66
+
+http:
+  method: PUT
+  url: http://localhost:8080/counter/update
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Authorization
+      value: Bearer <YOUR_JWT_TOKEN>
+  body:
+    type: json
+    data: |-
+      {
+        "id": "1ce98553-0f98-4758-8249-68cc110c834e",
+        "createdAt": "2026-11-24T07:03:24.8549217",
+        "updatedAt": "2026-11-24T07:03:24.8549217",
+        "createdBy": "DummyOrg",
+        "creatorId": "cd17f10c-6b8c-459f-882e-f2c564020970",
+        "updatedBy": "DummyOrg",
+        "deleted": false,
+        "organizationId": "6a998ea7-7f30-409a-8023-6a132aaea382",
+        "instituteId": null,
+        "instituteName": null,
+        "name": "STUDENT_ADMISSION1",
+        "initial": "ADM",
+        "latestValue":1,
+        "active": true
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

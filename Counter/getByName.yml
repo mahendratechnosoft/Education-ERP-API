@@ -1,0 +1,19 @@
+info:
+  name: getByName
+  type: http
+  seq: 68
+
+http:
+  method: GET
+  url: http://localhost:8080/counter/getByName/STUDENT_ADMISSION1
+  headers:
+    - name: Authorization
+      value: Bearer <YOUR_JWT_TOKEN>
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
