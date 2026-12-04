@@ -1,0 +1,30 @@
+info:
+  name: create
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/smtp-config/create"
+  body:
+    type: json
+    data: |-
+      {
+        "userId":"a8efdb19-b398-4645-bc2b-9af4518072ba",
+        "provider": "GMAIL",
+        "host": "smtp.gmail.com",
+        "port": 587,
+        "username": "theteritesh2@gmail.com",
+        "password": "rxoh dcza jxvl wfxn",
+        "security": "STARTTLS", //STARTTLS, SSL, NONE              
+        "fromEmail": "theteritesh2@gmail.com",
+        "fromName": "Ritesh Thete"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

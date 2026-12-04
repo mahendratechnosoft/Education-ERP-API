@@ -1,0 +1,7 @@
+info:
+  name: Email config
+  type: folder
+  seq: 64
+
+request:
+  auth: inherit

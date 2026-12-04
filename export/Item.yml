@@ -1,0 +1,48 @@
+info:
+  name: Item
+  type: http
+  seq: 7
+
+http:
+  method: POST
+  url: "{{baseUrl}}/export"
+  body:
+    type: json
+    data: |-
+      // {
+      //     "entityType": "STOCK",
+      //     "fileName": "stock report export",
+      //     "repeatParentRows": false,
+      //     "columns": [],
+      //     "filter": {
+      //         "instituteId": null,
+      //         "creatorIds": [],
+      //         "courseIds": [],
+      //         "from": "",
+      //         "to": "",
+      //         "itemType": null
+      //     }
+      // }
+
+      {
+          "entityType": "STUDENT",
+          "fileName": "student export",
+          "repeatParentRows": false,
+          "columns": [],
+          "filter": {
+              "instituteId": null,
+              "from": "2026-11-22",
+              "to": "2026-11-28",
+              "courseIds": [
+                  "3dbbdd8f-321e-41a1-8193-2682df2be033"
+              ]
+          }
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

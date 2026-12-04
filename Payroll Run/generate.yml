@@ -8,11 +8,12 @@ http:
   url: "{{baseUrl}}/payroll-run/generate"
   body:
     type: json
-    data: |-
-      {
-        "runId":"f050657b-2386-4a7a-938a-135534f87698",
-        "defaultPaymentDate":"2026-11-01"
-      }
+    data: |2-
+        {
+          "runId":"d99f4c46-2648-483c-96d9-f2858877218a",
+          "defaultPaymentDate":"2026-01-31",
+          "skipAttendance":false
+        }
   auth: inherit
 
 settings:

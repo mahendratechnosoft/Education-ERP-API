@@ -1,0 +1,54 @@
+info:
+  name: public/createUser
+  type: http
+  seq: 8
+
+http:
+  method: POST
+  url: "{{baseUrl}}/public/createUser"
+  body:
+    type: json
+    data: |-
+      {
+          "fullName": "Igor Burton",
+          "name": "Igor Burton",
+          "firstName": "Kirestin",
+          "middleName": "Sopoline Carpenter",
+          "lastName": "Burch",
+          "dateOfBirth": "1974-02-12",
+          "gender": "",
+          "bloodGroup": null,
+          "nationality": "Sint non ut commodo",
+          "religion": null,
+          "category": null,
+          "email": "zigocar@mailinator.com",
+          "phone": "1781985610",
+          "work": "Natus facere quaerat",
+          "department": "Physics",
+          "departmentId": "db00e2cd-2703-4d13-9067-817ad3f2b60d",
+          "shiftTime": "",
+          "hireDate": "2000-02-17",
+          "hiredate": "2000-02-17",
+          "role": "Librarian",
+          "roleId": "6aebd1be-9f24-44bf-a176-807a14de345d  ",
+          "profileImage": null,
+          "description": "Aliquid occaecat asp",
+          "address": "Minim possimus enim",
+          "city": "Alias quae ipsam lab",
+          "state": "Dolor dolores aperia",
+          "country": "Ducimus quo explica",
+          "pincode": "Hic inventore volupt",
+          "organizationId": "6a998ea7-7f30-409a-8023-6a132aaea382",
+          "instituteId": "77d3bafb-5b30-413c-bd5b-8fa1fb5a32d5",
+          "instituteName": "Deccan Education Society's Fergusson College",
+          "username": "Org_Aditya_2",
+          "password": "Pass@123"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

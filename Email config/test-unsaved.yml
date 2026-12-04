@@ -1,0 +1,29 @@
+info:
+  name: test-unsaved
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/smtp-config/test-unsaved"
+  body:
+    type: json
+    data: |-
+      {
+        "provider": "GMAIL",
+        "host": "smtp.gmail.com",
+        "port": 587,
+        "username": "theteritesh2@gmail.com",
+        "password": "rxoh dcza jxvl wfxn",
+        "security": "STARTTLS", //STARTTLS, SSL, NONE              
+        "fromEmail": "theteritesh2@gmail.com",
+        "fromName": "Ritesh Thete"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -5,10 +5,14 @@ info:
 
 http:
   method: GET
-  url: "{{baseUrl}}/enquiryStatus/getAllStatus?instituteId="
+  url: "{{baseUrl}}/enquiryStatus/getAllStatus?unique=true"
   params:
     - name: instituteId
       value: ""
+      type: query
+      disabled: true
+    - name: unique
+      value: "true"
       type: query
   auth: inherit
 
