@@ -1,0 +1,16 @@
+info:
+  name: salary-receipt
+  type: http
+  seq: 8
+
+http:
+  method: GET
+  url: "{{baseUrl}}/payslip/salary-receipt/e9bdbeba-bd43-4177-95b2-f33f61f748d9"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

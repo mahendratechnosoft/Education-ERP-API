@@ -1,0 +1,23 @@
+info:
+  name: getCurrentPolicy
+  type: http
+  seq: 9
+
+http:
+  method: GET
+  url: "{{baseUrl}}/book-issue/getCurrentPolicy?libraryId=fff08819-67c0-4b6c-ad54-3ab19efb418f&memberType=staff"
+  params:
+    - name: libraryId
+      value: fff08819-67c0-4b6c-ad54-3ab19efb418f
+      type: query
+    - name: memberType
+      value: staff
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

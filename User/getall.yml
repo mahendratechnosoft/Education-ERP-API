@@ -5,18 +5,43 @@ info:
 
 http:
   method: PUT
-  url: "{{baseUrl}}/user/getAllUser"
+  url: "{{baseUrl}}/user/getAllUser?page=0&size=10"
+  params:
+    - name: page
+      value: "0"
+      type: query
+    - name: size
+      value: "10"
+      type: query
   body:
     type: json
     data: |-
+      // {
+      //   "instituteId": "019a98d8-6a8b-4d87-a1de-f2efa6bc7d1b",
+      //   "search": "",
+      //   "creatorIds": [],
+      //   "from": "",
+      //   "to": "",
+      //   "excludeRole": ["STUDENT","INSTITUTE_ADMIN"],
+      //   "enabled": true
+      // }
+
       {
-        "instituteId": "019a98d8-6a8b-4d87-a1de-f2efa6bc7d1b",
-        "search": "",
-        "creatorIds": [],
-        "from": "",
-        "to": "",
-        "excludeRole": ["STUDENT","INSTITUTE_ADMIN"],
-        "enabled": true
+          "instituteId": "f5b95623-14a6-462f-b0f9-b61f3f45bbfd",
+          "search": "",
+          "creatorIds": [],
+          "from": "",
+          "to": "",
+          "excludeRole": [
+              "STUDENT",
+              "INSTITUTE_ADMIN"
+          ],
+          "excludeUserIds": [
+              "164c674e-3d08-4a49-8a61-104cfdd45ddb",
+              "f5b95623-14a6-462f-b0f9-b61f3f45bbfd"
+          ],
+          "role": [],
+          "enabled": true
       }
   auth: inherit
 

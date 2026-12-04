@@ -1,0 +1,30 @@
+info:
+  name: update
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: "{{baseUrl}}/smtp-config/update"
+  body:
+    type: json
+    data: |-
+      {
+         "id": "233ed896-9d8b-43b3-8cbc-bd2f7e759725",
+        "provider": "GMAIL",
+        "host": "smtp.gmail.com",
+        "port": 587,
+        "username": "theteritesh2@gmail.com",
+        "password": "rxoh dcza jxvl wfxn",
+        "security": "STARTTLS", //STARTTLS, SSL, NONE              
+        "fromEmail": "theteritesh2@gmail.com",
+        "fromName": "Ritesh Thete"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
