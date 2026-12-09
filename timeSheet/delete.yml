@@ -1,0 +1,19 @@
+info:
+  name: delete
+  type: http
+  seq: 76
+
+http:
+  method: DELETE
+  url: http://localhost:8080/timeSheet/delete/809151a7-c7cc-4eca-94d4-d7bc5177ef10
+  headers:
+    - name: Authorization
+      value: Bearer <YOUR_JWT_TOKEN>
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

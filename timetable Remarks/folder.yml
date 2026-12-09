@@ -1,0 +1,7 @@
+info:
+  name: timetable Remarks
+  type: folder
+  seq: 74
+
+request:
+  auth: inherit

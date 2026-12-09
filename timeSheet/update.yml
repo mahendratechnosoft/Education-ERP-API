@@ -1,0 +1,38 @@
+info:
+  name: update
+  type: http
+  seq: 74
+
+http:
+  method: PUT
+  url: http://localhost:8080/timeSheet/update
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Authorization
+      value: Bearer <YOUR_JWT_TOKEN>
+  body:
+    type: json
+    data: |-
+      {
+        "id": "809151a7-c7cc-4eca-94d4-d7bc5177ef10",
+        "createdAt": "2026-12-09T06:10:13.7046055",
+        "updatedAt": "2026-12-09T06:10:13.7046055",
+        "createdBy": "DummyOrg",
+        "creatorId": "29a0a53a-dae8-43f6-b88f-040f2ced7145",
+        "updatedBy": "DummyOrg",
+        "deleted": false,
+        "organizationId": "ae9a238a-ce02-47d7-a076-306ce1ac7ced",
+        "instituteId": null,
+        "instituteName": null,
+        "date": "2026-12-09",
+        "description": "Worked on ERP timetable module"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

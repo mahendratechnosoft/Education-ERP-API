@@ -1,0 +1,7 @@
+info:
+  name: timeSheet
+  type: folder
+  seq: 78
+
+request:
+  auth: inherit
