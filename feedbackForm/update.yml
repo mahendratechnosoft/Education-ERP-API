@@ -1,0 +1,50 @@
+info:
+  name: update
+  type: http
+  seq: 71
+
+http:
+  method: PUT
+  url: http://localhost:8080/feedbackForm/update
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Authorization
+      value: Bearer <TOKEN>
+  body:
+    type: json
+    data: "{\r
+
+      \  \"id\": \"<FORM_ID>\",\r
+
+      \  \"title\": \"Updated Course Feedback\",\r
+
+      \  \"formDate\": \"2026-12-08\",\r
+
+      \  \"expiryDate\": \"2027-01-15\",\r
+
+      \  \"questions\": [\r
+
+      \    {\r
+
+      \      \"id\": \"<QUESTION_ID>\",\r
+
+      \      \"question\": \"How would you rate the instructor?\",\r
+
+      \      \"answerType\": \"RATING\",\r
+
+      \      \"ratingLimit\": \"5\"\r
+
+      \    }\r
+
+      \  ]\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,40 @@
+info:
+  name: createBulk
+  type: http
+  seq: 69
+
+http:
+  method: POST
+  url: http://localhost:8080/studentClearance/createBulk
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOiI4MDA5MjQ2ZC00OWEwLTQ5OWEtOWE0Ni05MGM5MGVlYjBlZmYiLCJzdWIiOiJEWVBBVElMIiwiaWF0IjoxNzk1ODQ0NzgxLCJleHAiOjE3OTU5MzExODF9.IuywZQO6nSxkOq3OdAubrcBIcNZllacGQBaEZC57xnfi_AGUUV-MRW2hwZs0f7zfbeCEx5RypSc9bCKLXV9g0A
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      [
+        {
+          "studentId": "123456",
+          "cleared": false,
+          "instituteId": "<INSTITUTE_ID>",
+          "instituteName": "<INSTITUTE_NAME>",
+          "clearanceTypeId": "8cce8376-5a50-42a3-9f3e-dd28f839cdad"
+        },
+        {
+          "studentId": "123456",
+          "cleared": false,
+          "instituteId": "<INSTITUTE_ID>",
+          "instituteName": "<INSTITUTE_NAME>",
+          "clearanceTypeId": "8cce8376-5a50-42a3-9f3e-dd28f839cdad"
+        }
+      ]
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,7 @@
+info:
+  name: clearanceTypes
+  type: folder
+  seq: 72
+
+request:
+  auth: inherit

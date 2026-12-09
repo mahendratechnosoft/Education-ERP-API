@@ -1,0 +1,23 @@
+info:
+  name: getFeedbackResponseOverview
+  type: http
+  seq: 71
+
+http:
+  method: PUT
+  url: http://localhost:8080/feedbackResponse/getFeedbackResponseOverview
+  body:
+    type: json
+    data: |-
+      {
+        "feedbackFormId":"313906bb-a114-489d-9bc8-e8985b15aca6",
+        "staffUserId":"fabe9a03-8df3-4848-9afd-323ef70e113e"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

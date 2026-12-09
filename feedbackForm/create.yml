@@ -1,0 +1,56 @@
+info:
+  name: create
+  type: http
+  seq: 69
+
+http:
+  method: POST
+  url: http://localhost:8080/feedbackForm/create
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Authorization
+      value: Bearer <TOKEN>
+  body:
+    type: json
+    data: "{\r
+
+      \  \"title\": \"Mid-Semester Course Feedback\",\r
+
+      \  \"formDate\": \"2026-12-08\",\r
+
+      \  \"expiryDate\": \"2026-12-31\",\r
+
+      \  \"questions\": [\r
+
+      \    {\r
+
+      \      \"question\": \"How would you rate the course content?\",\r
+
+      \      \"answerType\": \"RATING\",\r
+
+      \      \"ratingLimit\": \"5\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \      \"question\": \"Any additional suggestions?\",\r
+
+      \      \"answerType\": \"TEXT\",\r
+
+      \      \"ratingLimit\": null\r
+
+      \    }\r
+
+      \  ]\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

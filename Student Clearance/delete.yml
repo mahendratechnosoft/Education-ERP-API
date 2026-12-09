@@ -1,0 +1,19 @@
+info:
+  name: delete
+  type: http
+  seq: 71
+
+http:
+  method: DELETE
+  url: http://localhost:8080/studentClearance/delete/754054fd-9cc9-42dd-aa83-a4241383da2e
+  headers:
+    - name: Authorization
+      value: Bearer <TOKEN>
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

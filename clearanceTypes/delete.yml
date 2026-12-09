@@ -1,0 +1,19 @@
+info:
+  name: delete
+  type: http
+  seq: 70
+
+http:
+  method: DELETE
+  url: http://localhost:8080/clearanceTypes/delete/46c662c1-b402-4407-be95-5ed4c8fa2015
+  headers:
+    - name: Authorization
+      value: Bearer <TOKEN>
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

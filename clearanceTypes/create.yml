@@ -1,0 +1,32 @@
+info:
+  name: create
+  type: http
+  seq: 67
+
+http:
+  method: POST
+  url: http://localhost:8080/clearanceTypes/create
+  headers:
+    - name: Authorization
+      value: Bearer <TOKEN>
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Library Clearance",
+        "department": "Library",
+        "description": "Clearance for all borrowed books and library dues",
+        "instituteId": "INst101",
+        "instituteName": "DYPATILCLG",
+        "approverId": "8009246d-49a0-499a-9a46-90c90eeb0eff"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

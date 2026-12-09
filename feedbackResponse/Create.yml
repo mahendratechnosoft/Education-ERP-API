@@ -1,0 +1,44 @@
+info:
+  name: Create
+  type: http
+  seq: 71
+
+http:
+  method: POST
+  url: http://localhost:8080/feedbackResponse/create
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Authorization
+      value: Bearer <TOKEN>
+  body:
+    type: json
+    data: "{\r
+
+      \  \"feedbackFormId\": \"<FORM_ID>\",\r
+
+      \  \"staffUserId\": \"<STAFF_USER_ID>\",\r
+
+      \  \"questionResponse\": [\r
+
+      \    {\r
+
+      \      \"questionId\": \"<QUESTION_ID>\",\r
+
+      \      \"rating\": 5,\r
+
+      \      \"answer\": \"Very clear and helpful\"\r
+
+      \    }\r
+
+      \  ]\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

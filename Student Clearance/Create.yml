@@ -1,0 +1,31 @@
+info:
+  name: Create
+  type: http
+  seq: 68
+
+http:
+  method: POST
+  url: http://localhost:8080/studentClearance/create
+  headers:
+    - name: Authorization
+      value: Bearer <TOKEN>
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "studentId": "123456",
+        "cleared": false,
+        "instituteId": "<INSTITUTE_ID>",
+        "instituteName": "<INSTITUTE_NAME>",
+       "clearanceTypeId":"8cce8376-5a50-42a3-9f3e-dd28f839cdad"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

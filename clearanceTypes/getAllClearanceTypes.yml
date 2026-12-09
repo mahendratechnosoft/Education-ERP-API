@@ -1,0 +1,42 @@
+info:
+  name: getAllClearanceTypes
+  type: http
+  seq: 71
+
+http:
+  method: PUT
+  url: http://localhost:8080/clearanceTypes/getAllClearanceTypes?page=0&size=10&sort=createdAt,desc
+  headers:
+    - name: Authorization
+      value: Bearer <TOKEN>
+    - name: Content-Type
+      value: application/json
+  params:
+    - name: page
+      value: "0"
+      type: query
+    - name: size
+      value: "10"
+      type: query
+    - name: sort
+      value: createdAt,desc
+      type: query
+  body:
+    type: json
+    data: |-
+      {
+        "instituteId": "",
+        "department": "",
+        "search": "",
+        "creatorIds": [],
+        "from": null,
+        "to": null
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

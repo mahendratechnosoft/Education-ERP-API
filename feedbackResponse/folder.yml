@@ -1,0 +1,7 @@
+info:
+  name: feedbackResponse
+  type: folder
+  seq: 75
+
+request:
+  auth: inherit

@@ -1,0 +1,32 @@
+info:
+  name: update
+  type: http
+  seq: 69
+
+http:
+  method: PUT
+  url: http://localhost:8080/studentClearance/update
+  headers:
+    - name: Authorization
+      value: Bearer <TOKEN>
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "id": "754054fd-9cc9-42dd-aa83-a4241383da2e",
+        "studentId": "123456",
+        "cleared": false,
+        "instituteId": "<INSTITUTE_ID>",
+        "instituteName": "<INSTITUTE_NAME>",
+        "clearanceTypeId": "8cce8376-5a50-42a3-9f3e-dd28f839cdad"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
