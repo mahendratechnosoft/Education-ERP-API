@@ -5,10 +5,10 @@ info:
 
 http:
   method: POST
-  url: "{{baseUrl}}/import?entityType=BOOK_COPY&instituteId=019a98d8-6a8b-4d87-a1de-f2efa6bc7d1b"
+  url: "{{baseUrl}}/import?entityType=EMPLOYEE_SALARY&instituteId=019a98d8-6a8b-4d87-a1de-f2efa6bc7d1b"
   params:
     - name: entityType
-      value: BOOK_COPY
+      value: EMPLOYEE_SALARY
       type: query
     - name: instituteId
       value: 019a98d8-6a8b-4d87-a1de-f2efa6bc7d1b
@@ -19,7 +19,7 @@ http:
       - name: file
         type: file
         value:
-          - C:\Users\HP\Downloads\book copy.xlsx
+          - C:\Users\HP\Downloads\emplyee payroll template 3.xlsx
         contentType: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
   auth: inherit
 

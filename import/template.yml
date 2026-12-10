@@ -5,17 +5,19 @@ info:
 
 http:
   method: GET
-  url: "{{baseUrl}}/import/template?entityType=BOOK_COPY&instituteId=019a98d8-6a8b-4d87-a1de-f2efa6bc7d1b&fileName=book copy"
+  url: "{{baseUrl}}/import/template?entityType=SUB_RACK"
   params:
     - name: entityType
-      value: BOOK_COPY
+      value: SUB_RACK
       type: query
     - name: instituteId
       value: 019a98d8-6a8b-4d87-a1de-f2efa6bc7d1b
       type: query
+      disabled: true
     - name: fileName
-      value: book copy
+      value: emplyee payroll template 3
       type: query
+      disabled: true
   auth: inherit
 
 settings:

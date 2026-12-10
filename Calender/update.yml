@@ -10,19 +10,21 @@ http:
     type: json
     data: |-
       {
-        "id": "e1e3bdbb-f571-4313-814a-2ff73a24acc0",
-        "createdAt": "2026-09-30T14:46:30.0039141",
-        "updatedAt": "2026-09-30T14:46:30.0039141",
-        "createdBy": "NewDummy101",
-        "creatorId": "60bf06c7-f459-43f3-a054-15cdfd1806c6",
-        "updatedBy": "NewDummy101",
+        "id": "bd911722-6107-478b-a957-99bfe3691c7f",
+        "createdAt": "2026-12-07T06:10:27.583754",
+        "updatedAt": "2026-12-07T06:18:29.627913",
+        "createdBy": "institute",
+        "creatorId": "a3e537af-b646-402a-ad49-40baacaa9e30",
+        "updatedBy": "institute",
         "deleted": false,
-        "organizationId": "ae9a238a-ce02-47d7-a076-306ce1ac7ced",
-        "instituteId": "39d79e57-aaa0-416f-a816-e17c2ed955ad",
-        "instituteName": "NewDummy101",
-        "date": "2026-01-01",
-        "dayType": "WORKING",
-        "remark": "New Year working day"
+        "organizationId": "dd3a1960-1d58-4b0f-93ee-b03bd7ea0a39",
+        "instituteId": "019a98d8-6a8b-4d87-a1de-f2efa6bc7d1b",
+        "instituteName": "instiute",
+        "userDetailsId": "d38d748d-69b8-4a24-b1ed-a34db96ba691",
+        "date": "2025-01-01",
+        "dayType": "HOLIDAY",
+        "title": null,
+        "remark": null
       }
   auth: inherit
 

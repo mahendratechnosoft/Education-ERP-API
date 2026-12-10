@@ -5,7 +5,7 @@ info:
 
 http:
   method: get
-  url: http://localhost:8080/userDetails/getAllUserBasicInfo
+  url: http://localhost:8080/userDetails/getAllUserBasicInfo?instituteId=019a98d8-6a8b-4d87-a1de-f2efa6bc7d1b
   headers:
     - name: Authorization
       value: Bearer eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOiJjMTY3YjFiYi0zZDU3LTRiNTgtYjNiZi1hNzNlNGVhODc0N2IiLCJzdWIiOiJjb21wYW55QGdtYWlsLmNvbSIsImlhdCI6MTc4NTg2Njk3MSwiZXhwIjoxNzg2MDQ2OTcxfQ.c-7PpUiYmUBxljzdZce1o6InVpzCywIXA3VVt1sQmrFk-ynE1MkArJaAReewFlIF_XFgMA1vAyQ-y5UQOzcarQ
@@ -15,9 +15,8 @@ http:
       type: query
       disabled: true
     - name: instituteId
-      value: 5455e2db-b885-4c2a-b395-193087cdd6c9
+      value: 019a98d8-6a8b-4d87-a1de-f2efa6bc7d1b
       type: query
-      disabled: true
   auth: inherit
 
 settings:

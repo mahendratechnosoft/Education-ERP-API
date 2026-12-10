@@ -10,12 +10,13 @@ http:
     type: json
     data: |-
       {
-        "category":"ticket_category",
-        "name":"CRM",
-        "color":"#ffffff",
-        "visibility":"INSTITUTE",
-        "defaultOption":false,
-        "instituteId":"019a98d8-6a8b-4d87-a1de-f2efa6bc7d1b"
+        "parentId": "fe696011-d966-4443-93e6-ea417deb9500",
+        "category": "CITY",
+        "name": "PUNE",
+        "color": "#ffffff",
+        "visibility": "INSTITUTE",
+        "defaultOption": false,
+        "instituteId": "019a98d8-6a8b-4d87-a1de-f2efa6bc7d1b"
       }
   auth: inherit
 
