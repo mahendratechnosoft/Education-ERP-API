@@ -10,7 +10,8 @@ http:
     type: json
     data: |-
       {
-        "categories":["ticket_category"]
+        "categories":["CITY"],
+        "parentId":"fe696011-d966-4443-93e6-ea417deb9500"
       //   "visibility":"INSTITUTE",
       //   "search":"new",
       //   "active":true

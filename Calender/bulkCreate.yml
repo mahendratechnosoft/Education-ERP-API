@@ -10,8 +10,9 @@ http:
     type: json
     data: |-
       {
-        "fromDate": "2026-09-11",
-        "toDate": "2026-10-31",
+        "userDetailsId":"d38d748d-69b8-4a24-b1ed-a34db96ba691",
+        "fromDate": "2025-01-01",
+        "toDate": "2026-01-31",
         "fixedWeekendDays": [
           "SUNDAY"
         ],

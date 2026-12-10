@@ -10,11 +10,11 @@ http:
     type: json
     data: |-
       {
+        "userDetailsId":"d38d748d-69b8-4a24-b1ed-a34db96ba691",
         "date": "2026-01-01",
         "dayType": "WORKING",
         "title": "This is he Event",
         "remark": "New Year working day"
-        
       }
   auth: inherit
 
@@ -23,3 +23,4 @@ settings:
   timeout: 0
   followRedirects: true
   maxRedirects: 5
+  forwardAuthorizationHeader: true

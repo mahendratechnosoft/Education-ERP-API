@@ -1,0 +1,7 @@
+info:
+  name: Attendance Setting
+  type: folder
+  seq: 68
+
+request:
+  auth: inherit
