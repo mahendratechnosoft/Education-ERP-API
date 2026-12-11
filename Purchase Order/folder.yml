@@ -1,7 +1,7 @@
 info:
   name: Purchase Order
   type: folder
-  seq: 60
+  seq: 63
 
 request:
   auth: inherit

@@ -1,0 +1,19 @@
+info:
+  name: getById
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: "{{baseUrl}}/loan-advance/getById/53988e34-7207-4c9a-b217-ba23f37f78af"
+  body:
+    type: json
+    data: ""
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

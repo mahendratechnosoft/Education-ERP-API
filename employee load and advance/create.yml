@@ -1,0 +1,29 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/loan-advance/create"
+  body:
+    type: json
+    data: |-
+      {
+           "userDetailsId":"fc6ee93d-e238-4579-be86-461ade4216ee",
+           "type":"LOAN",
+           "title":"Path santha loan",
+           "givenDate":"2026-01-01",
+           "givenAmount":"10000",
+           "alreadyReturnedAmount":"1000",
+           "alreadyReturnedDate":"2026-01-01",
+           "remarks":""
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

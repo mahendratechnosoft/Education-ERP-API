@@ -1,0 +1,16 @@
+info:
+  name: cancel
+  type: http
+  seq: 6
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/loan-advance/cancel/53988e34-7207-4c9a-b217-ba23f37f78af"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

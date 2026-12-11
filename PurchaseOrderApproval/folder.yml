@@ -1,7 +1,7 @@
 info:
   name: PurchaseOrderApproval
   type: folder
-  seq: 55
+  seq: 57
 
 request:
   auth: inherit

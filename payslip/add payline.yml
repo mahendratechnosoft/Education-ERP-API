@@ -10,11 +10,12 @@ http:
     type: json
     data: |-
       {
-        "payslipId": "ddee02fd-9cbe-4c8d-9a56-06b17d646811",
-        "componentName": "manual 2",
+        "payslipId": "31be1f32-897b-4d14-a3f1-169f39babbe8",
+        "componentName": "ADV/FINE",
         "type": "DEDUCTION", // EARNING, DEDUCTION
-        "amount": "100",
-        "remarks": "manual add"
+        "amount": "1000",
+        "remarks": "this month instanllament of pathsantha",
+        "loanAdvanceId":"53988e34-7207-4c9a-b217-ba23f37f78af"
       }
   auth: inherit
 

@@ -1,0 +1,24 @@
+info:
+  name: repay
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: "{{baseUrl}}/loan-advance/53988e34-7207-4c9a-b217-ba23f37f78af/repay"
+  body:
+    type: json
+    data: |-
+      {
+        "amount": "1000",
+        "repaymentDate": "2026-02-01",
+        "remarks": ""
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

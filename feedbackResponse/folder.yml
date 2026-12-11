@@ -1,7 +1,7 @@
 info:
   name: feedbackResponse
   type: folder
-  seq: 75
+  seq: 72
 
 request:
   auth: inherit

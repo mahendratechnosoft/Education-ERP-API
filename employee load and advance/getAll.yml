@@ -1,0 +1,31 @@
+info:
+  name: getAll
+  type: http
+  seq: 3
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/loan-advance/getAll"
+  body:
+    type: json
+    data: |-
+      {
+          "search": "",
+          "userDetailsId": "",
+          "userId": "",
+          "type": null,
+          "status": null,
+          "instituteId": "",
+          "orgLevelOnly": "",
+          "creatorIds": [],
+          "from": "",
+          "to": ""
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -5,7 +5,7 @@ info:
 
 http:
   method: GET
-  url: "{{baseUrl}}/payslip/getById/473cad26-9f5f-4bc2-9ccd-fe851a8c79f6"
+  url: "{{baseUrl}}/payslip/getById/31be1f32-897b-4d14-a3f1-169f39babbe8"
   auth: inherit
 
 settings:

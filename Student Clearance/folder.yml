@@ -1,7 +1,7 @@
 info:
   name: Student Clearance
   type: folder
-  seq: 73
+  seq: 69
 
 request:
   auth: inherit

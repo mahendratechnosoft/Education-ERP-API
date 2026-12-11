@@ -1,7 +1,7 @@
 info:
   name: Leave Approvals
   type: folder
-  seq: 57
+  seq: 60
 
 request:
   auth: inherit

@@ -1,7 +1,7 @@
 info:
   name: Counter
   type: folder
-  seq: 70
+  seq: 67
 
 request:
   auth: inherit

@@ -1,7 +1,7 @@
 info:
   name: Leave Settings
   type: folder
-  seq: 58
+  seq: 61
 
 request:
   auth: inherit
