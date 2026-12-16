@@ -1,0 +1,162 @@
+info:
+  name: Untitled 1
+  type: http
+  seq: 74
+
+http:
+  method: POST
+  url: http://localhost:8080/timetable/bulkCreate
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Authorization
+      value: Bearer <YOUR_JWT_TOKEN>
+  body:
+    type: json
+    data: |-
+      {
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-31",
+        "dailySchedule": {
+          "MONDAY": [
+            {
+              "startTime": "09:00:00",
+              "endTime": "10:00:00",
+              "subjectId": "117a190f-4ca5-4d1d-9fb1-033d08b508bc",
+              "facultyUserId": "faculty-user-id-1",
+              "facultyName": "Dr. Sharma",
+              "roomCode": "ROOM-101",
+              "sessionType": "LECTURE",
+              "remark": "Introduction to Java"
+            },
+            {
+              "startTime": "10:15:00",
+              "endTime": "11:15:00",
+              "subjectId": "2b625a38-5fff-4fa3-9f0a-7acae21792b9",
+              "facultyUserId": "faculty-user-id-2",
+              "facultyName": "Prof. Verma",
+              "roomCode": "LAB-201",
+              "sessionType": "PRACTICAL",
+              "remark": "Java practical session"
+            }
+          ],
+          "TUESDAY": [
+            {
+              "startTime": "09:00:00",
+              "endTime": "10:00:00",
+              "subjectId": "117a190f-4ca5-4d1d-9fb1-033d08b508bc",
+              "facultyUserId": "faculty-user-id-1",
+              "facultyName": "Dr. Sharma",
+              "roomCode": "ROOM-102",
+              "sessionType": "LECTURE",
+              "remark": "Object-oriented programming"
+            },
+            {
+              "startTime": "10:15:00",
+              "endTime": "11:15:00",
+              "subjectId": "2b625a38-5fff-4fa3-9f0a-7acae21792b9",
+              "facultyUserId": "faculty-user-id-2",
+              "facultyName": "Prof. Verma",
+              "roomCode": "LAB-202",
+              "sessionType": "PRACTICAL",
+              "remark": "Programming exercises"
+            }
+          ],
+          "WEDNESDAY": [
+            {
+              "startTime": "09:00:00",
+              "endTime": "10:00:00",
+              "subjectId": "2b625a38-5fff-4fa3-9f0a-7acae21792b9",
+              "facultyUserId": "faculty-user-id-1",
+              "facultyName": "Dr. Sharma",
+              "roomCode": "ROOM-101",
+              "sessionType": "LECTURE",
+              "remark": "Data structures"
+            },
+            {
+              "startTime": "10:15:00",
+              "endTime": "11:15:00",
+              "subjectId": "117a190f-4ca5-4d1d-9fb1-033d08b508bc",
+              "facultyUserId": "faculty-user-id-2",
+              "facultyName": "Prof. Verma",
+              "roomCode": "LAB-201",
+              "sessionType": "PRACTICAL",
+              "remark": "Data structures practical"
+            }
+          ],
+          "THURSDAY": [
+            {
+              "startTime": "09:00:00",
+              "endTime": "10:00:00",
+              "subjectId": "117a190f-4ca5-4d1d-9fb1-033d08b508bc",
+              "facultyUserId": "faculty-user-id-1",
+              "facultyName": "Dr. Sharma",
+              "roomCode": "ROOM-103",
+              "sessionType": "LECTURE",
+              "remark": "Database management systems"
+            },
+            {
+              "startTime": "10:15:00",
+              "endTime": "11:15:00",
+              "subjectId": "2b625a38-5fff-4fa3-9f0a-7acae21792b9",
+              "facultyUserId": "faculty-user-id-2",
+              "facultyName": "Prof. Verma",
+              "roomCode": "LAB-203",
+              "sessionType": "PRACTICAL",
+              "remark": "SQL practical session"
+            }
+          ],
+          "FRIDAY": [
+            {
+              "startTime": "09:00:00",
+              "endTime": "10:00:00",
+              "subjectId": "2b625a38-5fff-4fa3-9f0a-7acae21792b9",
+              "facultyUserId": "faculty-user-id-1",
+              "facultyName": "Dr. Sharma",
+              "roomCode": "ROOM-102",
+              "sessionType": "LECTURE",
+              "remark": "Software engineering"
+            },
+            {
+              "startTime": "11:30:00",
+              "endTime": "12:30:00",
+              "subjectId": "117a190f-4ca5-4d1d-9fb1-033d08b508bc",
+              "facultyUserId": "faculty-user-id-2",
+              "facultyName": "Prof. Verma",
+              "roomCode": "ROOM-202",
+              "sessionType": "WORKSHOP",
+              "remark": "Weekly workshop"
+            }
+          ],
+          "SATURDAY": [
+            {
+              "startTime": "09:00:00",
+              "endTime": "10:00:00",
+              "subjectId": "117a190f-4ca5-4d1d-9fb1-033d08b508bc",
+              "facultyUserId": "faculty-user-id-1",
+              "facultyName": "Dr. Sharma",
+              "roomCode": "ROOM-101",
+              "sessionType": "LECTURE",
+              "remark": "Weekly revision"
+            },
+            {
+              "startTime": "10:15:00",
+              "endTime": "11:15:00",
+              "subjectId": "2b625a38-5fff-4fa3-9f0a-7acae21792b9",
+              "facultyUserId": "faculty-user-id-2",
+              "facultyName": "Prof. Verma",
+              "roomCode": "LAB-201",
+              "sessionType": "PRACTICAL",
+              "remark": "Practical assessment"
+            }
+          ]
+        }
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
