@@ -1,0 +1,26 @@
+info:
+  name: setDefaultApprover
+  type: http
+  seq: 75
+
+http:
+  method: POST
+  url: "{{baseUrl}}/timeSheet/setDefaultApprover"
+  body:
+    type: json
+    data: |-
+      {
+        "approverIds": [
+          "418168c0-9fb8-42a6-b2c9-29666a1235e5",
+          "08bc0eeb-0be6-4d67-92c8-9ad3b7397f68"
+        ],
+        "status":false
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

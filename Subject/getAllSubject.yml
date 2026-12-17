@@ -8,7 +8,11 @@ http:
   url: "{{baseUrl}}/subject/getAllSubject"
   body:
     type: json
-    data: "{}"
+    data: |-
+      {
+        "year": 3,
+        "semester": 2
+      }
   auth: inherit
 
 settings:
