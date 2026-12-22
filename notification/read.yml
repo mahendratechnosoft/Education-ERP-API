@@ -1,0 +1,16 @@
+info:
+  name: read
+  type: http
+  seq: 4
+
+http:
+  method: PATCH
+  url: "{{baseUrl}}/notifications/e20d42cf-0875-4965-82e3-cac48ded5701/read"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
