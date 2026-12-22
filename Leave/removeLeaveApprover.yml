@@ -1,0 +1,23 @@
+info:
+  name: removeLeaveApprover
+  type: http
+  seq: 8
+
+http:
+  method: DELETE
+  url: "{{baseUrl}}/leaves/removeLeaveApprover?leaveId=3d3fcf2e-e8c0-479d-87c6-e8b717e20e1a&approverId=84bd5262-803a-4e9c-940d-fec871a01c39"
+  params:
+    - name: leaveId
+      value: 3d3fcf2e-e8c0-479d-87c6-e8b717e20e1a
+      type: query
+    - name: approverId
+      value: 84bd5262-803a-4e9c-940d-fec871a01c39
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
