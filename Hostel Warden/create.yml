@@ -1,0 +1,33 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/hostel-warden/create"
+  body:
+    type: json
+    data: |-
+      {
+        "hostel": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "user": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "roleType": "WARDEN",
+        "contactPhone": "9876543210",
+        "contactEmail": "warden@example.com",
+        "assignedFrom": "2026-01-01",
+        "active": true,
+        "remark": ""
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

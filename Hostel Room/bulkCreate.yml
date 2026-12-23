@@ -1,0 +1,49 @@
+info:
+  name: bulkCreate
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/hostel-room/bulk-create"
+  body:
+    type: json
+    data: |-
+      [
+        {
+          "hostel": {
+            "id": "00000000-0000-0000-0000-000000000001"
+          },
+          "block": {
+            "id": "00000000-0000-0000-0000-000000000001"
+          },
+          "roomNumber": "102",
+          "floorNumber": 1,
+          "roomType": "TRIPLE",
+          "category": "NON_AC",
+          "capacity": 3,
+          "status": "AVAILABLE"
+        },
+        {
+          "hostel": {
+            "id": "00000000-0000-0000-0000-000000000001"
+          },
+          "block": {
+            "id": "00000000-0000-0000-0000-000000000001"
+          },
+          "roomNumber": "103",
+          "floorNumber": 1,
+          "roomType": "DOUBLE",
+          "category": "AC",
+          "capacity": 2,
+          "status": "AVAILABLE"
+        }
+      ]
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

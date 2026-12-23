@@ -1,0 +1,33 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/hostel/create"
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Raajgad Hostel",
+        "code": "H-01",
+        "type": "BOYS",
+        "address": "Campus Road",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "411041",
+        "contactNumber": "9876543210",
+        "totalCapacity": 100,
+        "status": "ACTIVE",
+        "visibleToAllInstitutes": false,
+        "remark": "Main boys hostel"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

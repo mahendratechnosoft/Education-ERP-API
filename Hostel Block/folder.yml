@@ -1,0 +1,7 @@
+info:
+  name: Hostel Block
+  type: folder
+  seq: 78
+
+request:
+  auth: inherit

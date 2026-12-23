@@ -1,0 +1,7 @@
+info:
+  name: hostel visitor
+  type: folder
+  seq: 76
+
+request:
+  auth: inherit

@@ -1,0 +1,36 @@
+info:
+  name: update
+  type: http
+  seq: 3
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/hostel-room/update"
+  body:
+    type: json
+    data: |-
+      {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "hostel": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "block": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "roomNumber": "101",
+        "floorNumber": 1,
+        "roomType": "TRIPLE",
+        "category": "AC",
+        "capacity": 3,
+        "amenities": "AC, Study table, Wardrobe",
+        "status": "AVAILABLE",
+        "remark": ""
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

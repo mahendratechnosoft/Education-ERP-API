@@ -1,0 +1,30 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/hostel-bed/create"
+  body:
+    type: json
+    data: |-
+      {
+        "hostel": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "room": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "bedNumber": "101-A",
+        "status": "AVAILABLE",
+        "remark": ""
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

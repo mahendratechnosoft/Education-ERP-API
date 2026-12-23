@@ -1,0 +1,7 @@
+info:
+  name: Hostel Gate Pass
+  type: folder
+  seq: 84
+
+request:
+  auth: inherit

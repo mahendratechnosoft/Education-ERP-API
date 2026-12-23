@@ -1,0 +1,7 @@
+info:
+  name: Hostel Attendance
+  type: folder
+  seq: 83
+
+request:
+  auth: inherit

@@ -1,0 +1,36 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/hostel-allocation/create"
+  body:
+    type: json
+    data: |-
+      {
+        "student": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "hostel": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "bed": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "preferredHostelType": "BOYS",
+        "preferredRoomType": "TRIPLE",
+        "preferredCategory": "NON_AC",
+        "academicSession": "2026-27",
+        "expectedCheckoutDate": "2027-05-31",
+        "remark": "Direct allocation (omit bed for PENDING request)"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

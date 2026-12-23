@@ -1,0 +1,32 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/hostel-mess-allocation/create"
+  body:
+    type: json
+    data: |-
+      {
+        "student": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "mess": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "planType": "VEG",
+        "startDate": "2026-12-23",
+        "endDate": "2027-05-31",
+        "status": "ACTIVE",
+        "remark": ""
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

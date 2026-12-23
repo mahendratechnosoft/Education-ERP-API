@@ -1,0 +1,20 @@
+info:
+  name: approve
+  type: http
+  seq: 2
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/hostel-mess-off/00000000-0000-0000-0000-000000000001/approve?remark=Approved"
+  params:
+    - name: remark
+      value: "Approved"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

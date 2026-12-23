@@ -1,0 +1,28 @@
+info:
+  name: update
+  type: http
+  seq: 2
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/hostel-mess-menu/update"
+  body:
+    type: json
+    data: |-
+      {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "dayOfWeek": "MONDAY",
+        "mealType": "BREAKFAST",
+        "planType": "VEG",
+        "items": "Poha, Upma, Tea, Banana",
+        "timing": "07:30 AM - 09:30 AM",
+        "active": true
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

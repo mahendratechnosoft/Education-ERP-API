@@ -1,0 +1,32 @@
+info:
+  name: getAll
+  type: http
+  seq: 5
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/hostel/getAll?page=0&size=20"
+  params:
+    - name: page
+      value: "0"
+      type: query
+    - name: size
+      value: "20"
+      type: query
+  body:
+    type: json
+    data: |-
+      {
+        "search": ""
+        // "type": "BOYS",
+        // "status": "ACTIVE",
+        // "instituteId": ""
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

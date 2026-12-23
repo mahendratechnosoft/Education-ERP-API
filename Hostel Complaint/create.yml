@@ -1,0 +1,34 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/hostel-complaint/create"
+  body:
+    type: json
+    data: |-
+      {
+        "hostel": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "room": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "student": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "category": "ELECTRICAL",
+        "priority": "HIGH",
+        "title": "Ceiling fan not working",
+        "description": "Ceiling fan in room 101 stopped working."
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

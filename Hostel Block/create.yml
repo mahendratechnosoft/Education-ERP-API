@@ -1,0 +1,28 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/hostel-block/create"
+  body:
+    type: json
+    data: |-
+      {
+        "hostel": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "name": "Wing-A",
+        "totalFloors": 3,
+        "status": "ACTIVE",
+        "remark": "East wing"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

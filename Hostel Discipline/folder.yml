@@ -1,0 +1,7 @@
+info:
+  name: Hostel Discipline
+  type: folder
+  seq: 90
+
+request:
+  auth: inherit

@@ -1,0 +1,34 @@
+info:
+  name: getAll
+  type: http
+  seq: 9
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/hostel-gate-pass/getAll?page=0&size=20"
+  params:
+    - name: page
+      value: "0"
+      type: query
+    - name: size
+      value: "20"
+      type: query
+  body:
+    type: json
+    data: |-
+      {
+        "search": ""
+        // "hostelId": "00000000-0000-0000-0000-000000000001",
+        // "passType": "HOME_LEAVE",
+        // "status": "PENDING",
+        // "creatorIds": [],
+        // "userIds": []
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
