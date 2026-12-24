@@ -1,0 +1,38 @@
+info:
+  name: Create
+  type: http
+  seq: 94
+
+http:
+  method: POST
+  url: http://localhost:8080/activities/create
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Authorization
+      value: Bearer <TOKEN>
+  body:
+    type: json
+    data: "{\r
+
+      \  \"title\": \"Annual Sports Day\",\r
+
+      \  \"description\": \"Inter-department sports competition.\",\r
+
+      \  \"attachments\": [\r
+
+      \    \"https://example.com/file1.pdf\"\r
+
+      \  ],\r
+
+      \  \"category\": \"Sports\"\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
