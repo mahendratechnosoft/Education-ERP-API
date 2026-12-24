@@ -1,0 +1,19 @@
+info:
+  name: committeeDiscussion
+  type: http
+  seq: 81
+
+http:
+  method: DELETE
+  url: http://localhost:8080/committeeDiscussion/delete/cf0dfb6f-4a3c-4a5f-a9f9-8acf884e0b52
+  headers:
+    - name: Authorization
+      value: Bearer <TOKEN>
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

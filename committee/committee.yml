@@ -1,0 +1,31 @@
+info:
+  name: committee
+  type: http
+  seq: 75
+
+http:
+  method: POST
+  url: http://localhost:8080/committee/create
+  headers:
+    - name: Authorization
+      value: Bearer <TOKEN>
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "title": "Anti-Ragging Committee",
+        "type": "DISCIPLINARY",
+        "description": "Committee to monitor and prevent ragging on campus.",
+      "profileImage": "image"
+       
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

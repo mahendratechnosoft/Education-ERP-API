@@ -1,0 +1,7 @@
+info:
+  name: Committee Discussion
+  type: folder
+  seq: 82
+
+request:
+  auth: inherit

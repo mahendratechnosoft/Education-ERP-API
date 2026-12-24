@@ -1,0 +1,19 @@
+info:
+  name: removeMember
+  type: http
+  seq: 79
+
+http:
+  method: DELETE
+  url: http://localhost:8080/committee/removeMember/4d183b10-b005-4e2c-adcb-394203893fe8
+  headers:
+    - name: Authorization
+      value: Bearer <TOKEN>
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

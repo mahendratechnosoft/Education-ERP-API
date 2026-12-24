@@ -1,0 +1,19 @@
+info:
+  name: getById
+  type: http
+  seq: 76
+
+http:
+  method: GET
+  url: http://localhost:8080/committee/getById/395c3e02-ff44-4d47-898d-f4d3963d41b9
+  headers:
+    - name: Authorization
+      value: Bearer <TOKEN>
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

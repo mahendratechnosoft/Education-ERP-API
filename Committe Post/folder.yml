@@ -1,0 +1,7 @@
+info:
+  name: Committe Post
+  type: folder
+  seq: 81
+
+request:
+  auth: inherit

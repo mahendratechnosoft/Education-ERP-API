@@ -1,0 +1,32 @@
+info:
+  name: create
+  type: http
+  seq: 76
+
+http:
+  method: POST
+  url: http://localhost:8080/committeePost/create
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Authorization
+      value: Bearer <TOKEN>
+  body:
+    type: json
+    data: |-
+      {
+        "committeeId": "869b1875-5f90-48af-ad30-3540cdbfa342",
+        "title": "Annual Meeting Notice",
+        "description": "Details about the upcoming committee meeting.",
+        "attachments": [
+          "https://example.com/file1.pdf"
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

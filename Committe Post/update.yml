@@ -1,0 +1,33 @@
+info:
+  name: update
+  type: http
+  seq: 77
+
+http:
+  method: PUT
+  url: http://localhost:8080/committeePost/update
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Authorization
+      value: Bearer <TOKEN>
+  body:
+    type: json
+    data: |-
+      {
+        "id": "6bf85848-2081-4392-9ef1-57c085f66808",
+        "committeeId": "committee-id",
+        "title": "Updated Meeting Notice",
+        "description": "Updated details.",
+        "attachments": [
+          "https://example.com/file1.pdf"
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
