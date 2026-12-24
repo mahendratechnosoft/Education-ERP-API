@@ -1,0 +1,29 @@
+info:
+  name: update
+  type: http
+  seq: 2
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/hostel-block/update"
+  body:
+    type: json
+    data: |-
+      {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "hostel": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "name": "Wing-A",
+        "totalFloors": 4,
+        "status": "ACTIVE",
+        "remark": "Updated wing"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

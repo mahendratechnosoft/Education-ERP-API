@@ -1,0 +1,26 @@
+info:
+  name: transfer
+  type: http
+  seq: 3
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/hostel-allocation/transfer"
+  body:
+    type: json
+    data: |-
+      {
+        "allocationId": "00000000-0000-0000-0000-000000000001",
+        "bedId": "00000000-0000-0000-0000-000000000001",
+        "actionDate": "2026-12-23",
+        "reason": "Roommate preference",
+        "remark": "Transferred to new bed"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

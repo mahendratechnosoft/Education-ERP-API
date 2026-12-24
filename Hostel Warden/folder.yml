@@ -1,0 +1,7 @@
+info:
+  name: Hostel Warden
+  type: folder
+  seq: 81
+
+request:
+  auth: inherit

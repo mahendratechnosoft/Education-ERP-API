@@ -1,0 +1,36 @@
+info:
+  name: bulkMark
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/hostel-attendance/bulk-mark"
+  body:
+    type: json
+    data: |-
+      [
+        {
+          "hostel": {
+            "id": "00000000-0000-0000-0000-000000000001"
+          },
+          "room": {
+            "id": "00000000-0000-0000-0000-000000000001"
+          },
+          "student": {
+            "id": "00000000-0000-0000-0000-000000000001"
+          },
+          "attendanceDate": "2026-12-23",
+          "session": "NIGHT",
+          "status": "PRESENT",
+          "remark": ""
+        }
+      ]
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

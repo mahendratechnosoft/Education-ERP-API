@@ -1,0 +1,35 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/hostel-room/create"
+  body:
+    type: json
+    data: |-
+      {
+        "hostel": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "block": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "roomNumber": "101",
+        "floorNumber": 1,
+        "roomType": "TRIPLE",
+        "category": "NON_AC",
+        "capacity": 3,
+        "amenities": "Study table, Wardrobe, Fan",
+        "status": "AVAILABLE",
+        "remark": ""
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

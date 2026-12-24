@@ -1,0 +1,7 @@
+info:
+  name: Hostel Complaint
+  type: folder
+  seq: 89
+
+request:
+  auth: inherit

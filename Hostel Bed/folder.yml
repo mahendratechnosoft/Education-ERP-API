@@ -1,0 +1,7 @@
+info:
+  name: Hostel Bed
+  type: folder
+  seq: 80
+
+request:
+  auth: inherit

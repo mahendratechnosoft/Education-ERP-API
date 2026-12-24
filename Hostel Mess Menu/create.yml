@@ -1,0 +1,30 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/hostel-mess-menu/create"
+  body:
+    type: json
+    data: |-
+      {
+        "mess": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "dayOfWeek": "MONDAY",
+        "mealType": "BREAKFAST",
+        "planType": "VEG",
+        "items": "Poha, Tea, Banana",
+        "timing": "07:30 AM - 09:00 AM",
+        "active": true
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

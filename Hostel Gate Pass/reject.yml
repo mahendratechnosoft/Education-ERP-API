@@ -1,0 +1,20 @@
+info:
+  name: reject
+  type: http
+  seq: 3
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/hostel-gate-pass/00000000-0000-0000-0000-000000000001/reject?remark=Exam+week"
+  params:
+    - name: remark
+      value: "Exam week"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

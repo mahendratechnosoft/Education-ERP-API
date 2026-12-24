@@ -1,0 +1,34 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/hostel-visitor/create"
+  body:
+    type: json
+    data: |-
+      {
+        "student": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "hostel": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "visitorName": "Ramesh Patil",
+        "relation": "Father",
+        "phone": "9876543210",
+        "idProofType": "AADHAAR",
+        "idProofNumber": "1234-5678-9012",
+        "purpose": "Personal visit",
+        "remark": ""
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,20 @@
+info:
+  name: cancel
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/hostel-gate-pass/00000000-0000-0000-0000-000000000001/cancel?remark=Cancelled"
+  params:
+    - name: remark
+      value: "Cancelled"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

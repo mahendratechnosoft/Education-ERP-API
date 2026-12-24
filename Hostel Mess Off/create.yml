@@ -1,0 +1,30 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/hostel-mess-off/create"
+  body:
+    type: json
+    data: |-
+      {
+        "student": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "mess": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "fromDate": "2026-12-24",
+        "toDate": "2026-12-28",
+        "reason": "Going home for vacation"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

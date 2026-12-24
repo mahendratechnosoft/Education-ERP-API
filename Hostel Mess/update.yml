@@ -1,0 +1,30 @@
+info:
+  name: update
+  type: http
+  seq: 2
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/hostel-mess/update"
+  body:
+    type: json
+    data: |-
+      {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "name": "Central Boys Mess",
+        "hostel": {
+          "id": "00000000-0000-0000-0000-000000000001"
+        },
+        "capacity": 250,
+        "status": "ACTIVE",
+        "visibleToAllInstitutes": true,
+        "remark": "Updated capacity"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

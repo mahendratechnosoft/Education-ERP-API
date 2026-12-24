@@ -1,0 +1,26 @@
+info:
+  name: checkout
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/hostel-allocation/checkout"
+  body:
+    type: json
+    data: |-
+      {
+        "allocationId": "00000000-0000-0000-0000-000000000001",
+        "actionDate": "2026-12-23",
+        "keyReturned": true,
+        "furnitureOk": true,
+        "remark": "All items returned in good condition"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
