@@ -1,18 +1,18 @@
 info:
-  name: acceptReturn
+  name: markReturn
   type: http
-  seq: 11
+  seq: 9
 
 http:
   method: POST
-  url: "{{baseUrl}}/staffGatePass/acceptReturn"
+  url: "{{baseUrl}}/staffGatePass/markReturn"
   body:
     type: json
     data: |-
       {
         "id": "<GATE_PASS_ID>",
         "userId": "<APPROVER_USER_ID>",
-        "status": "APPROVED",
+        "actualInDateTime": "2026-12-25T17:15:00",
         "remark": "Returned and checked in"
       }
   auth: inherit
