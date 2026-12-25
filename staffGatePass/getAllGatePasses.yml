@@ -1,0 +1,38 @@
+info:
+  name: getAllGatePasses
+  type: http
+  seq: 5
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/staffGatePass/getAllGatePasses?page=0&size=10&sort=createdAt,desc"
+  params:
+    - name: page
+      value: "0"
+      type: query
+    - name: size
+      value: "10"
+      type: query
+    - name: sort
+      value: createdAt,desc
+      type: query
+  body:
+    type: json
+    data: |-
+      {
+        "search": "",
+        "instituteId": "",
+        "fromDateTime": "2026-12-01T00:00:00",
+        "toDateTime": "2026-12-31T23:59:59",
+        "creatorIds": [],
+        "approverId": "",
+        "status": null
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

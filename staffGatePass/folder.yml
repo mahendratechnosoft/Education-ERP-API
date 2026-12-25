@@ -1,0 +1,7 @@
+info:
+  name: staffGatePass
+  type: folder
+  seq: 90
+
+request:
+  auth: inherit

@@ -1,0 +1,33 @@
+info:
+  name: update
+  type: http
+  seq: 2
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/staffGatePass/update"
+  body:
+    type: json
+    data: |-
+      {
+        "id": "<GATE_PASS_ID>",
+        "outDateTime": "2026-12-25T15:30:00",
+        "inDateTime": "2026-12-25T17:30:00",
+        "reason": "Updated reason for gate pass",
+        "attachments": [],
+        "approver": [
+          {
+            "user": {
+              "id": "<APPROVER_USER_ID>"
+            }
+          }
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

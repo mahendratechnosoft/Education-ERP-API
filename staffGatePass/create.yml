@@ -1,0 +1,32 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/staffGatePass/create"
+  body:
+    type: json
+    data: |-
+      {
+        "outDateTime": "2026-12-25T15:00:00",
+        "inDateTime": "2026-12-25T17:00:00",
+        "reason": "Personal bank work",
+        "attachments": [],
+        "approver": [
+          {
+            "user": {
+              "id": "<APPROVER_USER_ID>"
+            }
+          }
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
