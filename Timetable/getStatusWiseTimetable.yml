@@ -1,0 +1,38 @@
+info:
+  name: getStatusWiseTimetable
+  type: http
+  seq: 96
+
+http:
+  method: PUT
+  url: http://localhost:8080/timetable/getStatusWiseTimetable?page=0&size=20
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Authorization
+      value: Bearer <YOUR_TOKEN>
+  params:
+    - name: page
+      value: "0"
+      type: query
+    - name: size
+      value: "20"
+      type: query
+  body:
+    type: json
+    data: |-
+      {
+        "instituteId": "",
+        "status":"UPCOMMING",
+        "from": "2026-12-25",
+        "to": "2026-12-25",
+        "currentDateTime": "2026-12-25T12:30:00"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
