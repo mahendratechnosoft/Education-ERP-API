@@ -1,7 +1,7 @@
 info:
   name: getAll
   type: http
-  seq: 78
+  seq: 3
 
 http:
   method: POST

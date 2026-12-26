@@ -1,0 +1,19 @@
+info:
+  name: delete
+  type: http
+  seq: 5
+
+http:
+  method: DELETE
+  url: http://localhost:8080/community/delete/fe3ba294-90f0-4ea9-b855-ecd80475f229
+  headers:
+    - name: Authorization
+      value: Bearer <YOUR_TOKEN>
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

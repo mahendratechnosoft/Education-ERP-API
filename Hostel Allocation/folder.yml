@@ -1,7 +1,7 @@
 info:
   name: Hostel Allocation
   type: folder
-  seq: 82
+  seq: 85
 
 request:
   auth: inherit

@@ -1,0 +1,23 @@
+info:
+  name: updateMemberStatus
+  type: http
+  seq: 7
+
+http:
+  method: PUT
+  url: http://localhost:8080/communityMembers/updateMemberStatus/%3CMEMBER_ID%3E?status=Active
+  headers:
+    - name: Authorization
+      value: Bearer <YOUR_TOKEN>
+  params:
+    - name: status
+      value: Active
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

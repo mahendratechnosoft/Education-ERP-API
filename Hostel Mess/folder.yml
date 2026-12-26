@@ -1,7 +1,7 @@
 info:
   name: Hostel Mess
   type: folder
-  seq: 85
+  seq: 88
 
 request:
   auth: inherit

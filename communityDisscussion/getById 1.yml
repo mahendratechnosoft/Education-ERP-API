@@ -1,0 +1,19 @@
+info:
+  name: getById
+  type: http
+  seq: 97
+
+http:
+  method: GET
+  url: http://localhost:8080/communityDiscussion/getById/5f4a0163-7b0c-44bc-b45f-4e18ed12adac
+  headers:
+    - name: Authorization
+      value: Bearer <YOUR_TOKEN>
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

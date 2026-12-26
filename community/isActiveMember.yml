@@ -1,0 +1,26 @@
+info:
+  name: isActiveMember
+  type: http
+  seq: 97
+
+http:
+  method: GET
+  url: http://localhost:8080/communityMembers/isActiveMember?communityId=0148c8e6-d988-4f7c-bee4-1d5680c41f79&userId=29a0a53a-dae8-43f6-b88f-040f2ced7145
+  headers:
+    - name: Authorization
+      value: Bearer <TOKEN>
+  params:
+    - name: communityId
+      value: 0148c8e6-d988-4f7c-bee4-1d5680c41f79
+      type: query
+    - name: userId
+      value: 29a0a53a-dae8-43f6-b88f-040f2ced7145
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

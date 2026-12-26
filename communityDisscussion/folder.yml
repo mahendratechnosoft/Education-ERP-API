@@ -1,0 +1,7 @@
+info:
+  name: communityDisscussion
+  type: folder
+  seq: 95
+
+request:
+  auth: inherit

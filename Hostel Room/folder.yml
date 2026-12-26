@@ -1,7 +1,7 @@
 info:
   name: Hostel Room
   type: folder
-  seq: 79
+  seq: 80
 
 request:
   auth: inherit

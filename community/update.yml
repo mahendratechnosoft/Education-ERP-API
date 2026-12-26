@@ -1,0 +1,40 @@
+info:
+  name: update
+  type: http
+  seq: 2
+
+http:
+  method: PUT
+  url: http://localhost:8080/community/update
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Authorization
+      value: Bearer <YOUR_TOKEN>
+  body:
+    type: json
+    data: |-
+      {
+        "id": "fe3ba294-90f0-4ea9-b855-ecd80475f229",
+        "createdAt": "2026-12-25T10:16:29.9464064",
+        "updatedAt": "2026-12-25T10:16:29.9464064",
+        "createdBy": "DummyOrg",
+        "creatorId": "29a0a53a-dae8-43f6-b88f-040f2ced7145",
+        "updatedBy": "DummyOrg",
+        "deleted": false,
+        "organizationId": "ae9a238a-ce02-47d7-a076-306ce1ac7ced",
+        "instituteId": null,
+        "instituteName": null,
+        "title": "Coding Club",
+        "type": "TECH",
+        "description": "Community for developers and learners",
+        "profileImage": "https://example.com/logo.png"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

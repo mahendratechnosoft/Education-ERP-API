@@ -1,0 +1,42 @@
+info:
+  name: update
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: http://localhost:8080/communityDiscussion/update
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Authorization
+      value: Bearer <YOUR_TOKEN>
+  body:
+    type: json
+    data: |-
+      {
+        "id": "5f4a0163-7b0c-44bc-b45f-4e18ed12adac",
+        "createdAt": "2026-12-25T10:21:29.3421601",
+        "updatedAt": "2026-12-25T10:21:29.3421601",
+        "createdBy": "DummyOrg",
+        "creatorId": "29a0a53a-dae8-43f6-b88f-040f2ced7145",
+        "updatedBy": "DummyOrg",
+        "deleted": false,
+        "organizationId": "ae9a238a-ce02-47d7-a076-306ce1ac7ced",
+        "instituteId": null,
+        "instituteName": null,
+        "communityId": "<COMMUNITY_ID>",
+        "title": "Welcome Post",
+        "description": "First community post",
+        "attachments": [
+          "https://example.com/file1.pdf"
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

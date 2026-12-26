@@ -1,7 +1,7 @@
 info:
   name: activities
   type: folder
-  seq: 99
+  seq: 94
 
 request:
   auth: inherit

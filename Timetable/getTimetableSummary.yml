@@ -16,7 +16,7 @@ http:
     data: |-
       {
         "instituteId": "",
-        "from": "2026-12-24",
+        "from": "2026-12-25",
         "to": "2026-12-25",
         "currentDateTime": "2026-12-25T12:30:00"
       }

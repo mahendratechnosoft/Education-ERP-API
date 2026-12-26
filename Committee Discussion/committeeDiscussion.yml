@@ -1,7 +1,7 @@
 info:
   name: committeeDiscussion
   type: http
-  seq: 81
+  seq: 5
 
 http:
   method: DELETE

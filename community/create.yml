@@ -1,0 +1,34 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/community/create
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Authorization
+      value: Bearer <YOUR_TOKEN>
+  body:
+    type: json
+    data: "{\r
+
+      \  \"title\": \"Coding Club\",\r
+
+      \  \"type\": \"TECH\",\r
+
+      \  \"description\": \"Community for developers and learners\",\r
+
+      \  \"profileImage\": \"https://example.com/logo.png\"\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

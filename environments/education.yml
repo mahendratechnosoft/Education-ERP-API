@@ -3,4 +3,4 @@ variables:
   - name: baseUrl
     value: http://localhost:8080
   - name: bearerToken
-    value: eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOiIyOWEwYTUzYS1kYWU4LTQzZjYtYjg4Zi0wNDBmMmNlZDcxNDUiLCJzdWIiOiJEdW1teU9yZyIsImlhdCI6MTc5ODE3NzQxOCwiZXhwIjoxNzk4MjYzODE4fQ.IkKSx-2NqQE3ASqI3aU_8hfeEwZ55gINdURZWTLmmBNwIhEu9DXwGzfkQLiGarACUhFXZoLENS6BjMz1cy_VYg
+    value: eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOiIyOWEwYTUzYS1kYWU4LTQzZjYtYjg4Zi0wNDBmMmNlZDcxNDUiLCJzdWIiOiJEdW1teU9yZyIsImlhdCI6MTc5ODI2MTU3MCwiZXhwIjoxNzk4MzQ3OTcwfQ.cyII1bGPRd6hG0v6-GOY1bGrlKH9DrgVA9Ab0tUZxaXDm2M2UQdXNU030mra7gYFu0KeOXAZNsuipRonw73o6w

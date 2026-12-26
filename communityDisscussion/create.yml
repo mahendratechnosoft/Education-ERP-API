@@ -1,0 +1,31 @@
+info:
+  name: create
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:8080/communityDiscussion/create
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Authorization
+      value: Bearer <YOUR_TOKEN>
+  body:
+    type: json
+    data: |-
+      {
+        "communityId": "9033e7fd-615c-4e61-b3f1-527424b4a608",
+        "message": "First community post",
+        "attachments": [
+          "https://example.com/file1.pdf"
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

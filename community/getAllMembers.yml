@@ -1,0 +1,36 @@
+info:
+  name: getAllMembers
+  type: http
+  seq: 99
+
+http:
+  method: PUT
+  url: http://localhost:8080/communityMembers/getAll?page=0&size=20
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Authorization
+      value: Bearer <YOUR_TOKEN>
+  params:
+    - name: page
+      value: "0"
+      type: query
+    - name: size
+      value: "20"
+      type: query
+  body:
+    type: json
+    data: |-
+      {
+        "search": "",
+        "communityId": "9033e7fd-615c-4e61-b3f1-527424b4a608",
+        "status": "Active"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
