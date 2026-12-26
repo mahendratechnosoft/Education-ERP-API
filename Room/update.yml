@@ -25,6 +25,8 @@ http:
         "totalColumns": 2,
         "frontLabel": "BOARD / PODIUM",
         "numberingStyle": "ROW_COL",
+        "seatUnitType": "BENCH",
+        "seatsPerUnit": 2,
         "seats": [
           { "rowIndex": 0, "colIndex": 0, "rowLabel": "A", "seatNumber": "A1", "seatStatus": "ACTIVE", "seatType": "REGULAR" },
           { "rowIndex": 0, "colIndex": 1, "rowLabel": "A", "seatNumber": "A2", "seatStatus": "ACTIVE", "seatType": "REGULAR" },
