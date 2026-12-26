@@ -1,0 +1,24 @@
+info:
+  name: swapOrMove
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: "{{baseUrl}}/exam-seating/swap-or-move"
+  body:
+    type: json
+    data: |-
+      {
+        "examId": "{{examId}}",
+        "sourceAllocationId": "{{allocationIdA}}",
+        "targetAllocationId": "{{allocationIdB}}"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

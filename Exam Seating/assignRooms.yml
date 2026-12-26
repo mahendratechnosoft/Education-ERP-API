@@ -1,0 +1,23 @@
+info:
+  name: assignRooms
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/exam-seating/assign-rooms"
+  body:
+    type: json
+    data: |-
+      {
+        "examId": "{{examId}}",
+        "roomIds": ["{{roomId}}"]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
