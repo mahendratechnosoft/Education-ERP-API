@@ -13,7 +13,8 @@ http:
         "search": "",
         "roomType": "",
         "status": "",
-        "building": ""
+        "building": "",
+        "excludeIds": []
       }
   auth: inherit
 
