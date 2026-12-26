@@ -1,0 +1,41 @@
+info:
+  name: Create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/room/create"
+  body:
+    type: json
+    data: |-
+      {
+        "roomCode": "CS-101",
+        "roomName": "Data Structures Lab",
+        "roomType": "COMPUTER_LAB",
+        "building": "Academic Block A",
+        "floorNumber": 1,
+        "seatingCapacity": 60,
+        "examCapacity": 30,
+        "amenities": "Projector, AC, Wi-Fi, Smart Board",
+        "description": "Primary computer science practical lab",
+        "status": "AVAILABLE",
+        "totalRows": 2,
+        "totalColumns": 2,
+        "frontLabel": "BOARD / PODIUM",
+        "numberingStyle": "ROW_COL",
+        "seats": [
+          { "rowIndex": 0, "colIndex": 0, "rowLabel": "A", "seatNumber": "A1", "seatStatus": "ACTIVE", "seatType": "REGULAR" },
+          { "rowIndex": 0, "colIndex": 1, "rowLabel": "A", "seatNumber": "A2", "seatStatus": "ACTIVE", "seatType": "REGULAR" },
+          { "rowIndex": 1, "colIndex": 0, "rowLabel": "B", "seatNumber": "B1", "seatStatus": "ACTIVE", "seatType": "REGULAR" },
+          { "rowIndex": 1, "colIndex": 1, "rowLabel": "B", "seatNumber": "B2", "seatStatus": "BLOCKED", "seatType": "REGULAR" }
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
