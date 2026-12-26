@@ -1,0 +1,31 @@
+info:
+  name: Create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/room/create"
+  body:
+    type: json
+    data: |-
+      {
+        "roomCode": "CS-101",
+        "roomName": "Data Structures Lab",
+        "roomType": "COMPUTER_LAB",
+        "building": "Academic Block A",
+        "floorNumber": 1,
+        "seatingCapacity": 60,
+        "examCapacity": 30,
+        "amenities": "Projector, AC, Wi-Fi, Smart Board",
+        "description": "Primary computer science practical lab",
+        "status": "AVAILABLE"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

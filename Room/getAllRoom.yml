@@ -1,0 +1,25 @@
+info:
+  name: getAllRoom
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/room/getAllRoom?page=0&size=20"
+  body:
+    type: json
+    data: |-
+      {
+        "search": "",
+        "roomType": "",
+        "status": "",
+        "building": ""
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

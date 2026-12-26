@@ -1,0 +1,32 @@
+info:
+  name: update
+  type: http
+  seq: 2
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/room/update"
+  body:
+    type: json
+    data: |-
+      {
+        "id": "{{roomId}}",
+        "roomCode": "CS-101",
+        "roomName": "Data Structures Lab",
+        "roomType": "COMPUTER_LAB",
+        "building": "Academic Block A",
+        "floorNumber": 1,
+        "seatingCapacity": 65,
+        "examCapacity": 32,
+        "amenities": "Projector, AC, Wi-Fi, Smart Board",
+        "description": "Updated lab capacity",
+        "status": "AVAILABLE"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
